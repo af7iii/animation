@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Afinur & Arshiya — Our Story</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="app">
+  <header class="topbar">
+    <div class="brand">A <span>little story</span> of us <b>🤍</b></div>
+    <div class="runtime">2D ANIMATED STORY · 08:00</div>
+  </header>
+
+  <section class="stage-wrap" aria-label="Animated story scene">
+    <div id="stage" class="stage cafe">
+      <div class="sky"></div><div class="sun"></div><div class="cloud cloud-a"></div><div class="cloud cloud-b"></div>
+      <div class="stars"></div><div class="moon"></div>
+      <div class="city city-back"></div><div class="city city-front"></div>
+      <div class="ground"></div><div class="path"></div>
+      <div id="sceneProps" class="props"></div>
+      <div class="scene-glow"></div>
+      <div id="afinur" class="person afinur">
+        <div class="shadow"></div><div class="legs"><i></i><i></i></div>
+        <div class="body"><span class="arm arm-left"></span><span class="arm arm-right"></span></div>
+        <div class="neck"></div><div class="head"><span class="hair"></span><span class="glasses"><i></i><i></i></span><span class="eye"></span><span class="smile"></span></div>
+      </div>
+      <div id="arshiya" class="person arshiya">
+        <div class="shadow"></div><div class="legs"><i></i><i></i></div>
+        <div class="body"><span class="arm arm-left"></span><span class="arm arm-right"></span></div>
+        <div class="neck"></div><div class="head"><span class="hair"></span><span class="earring"></span><span class="eye"></span><span class="smile"></span></div>
+      </div>
+      <div id="propFloat" class="prop-float"></div>
+      <div class="vignette"></div>
+      <div class="scene-heading"><span id="date">25 DECEMBER 2025</span><h1 id="sceneTitle">The first time I saw her</h1></div>
+      <div class="speech" id="speech"></div>
+    </div>
+  </section>
+
+  <section class="story-info">
+    <div class="scene-count"><span id="sceneNumber">01</span><small> / 17</small></div>
+    <div class="caption-area"><p id="caption">Some moments begin without a single word.</p><div class="progress"><div id="progressFill"></div></div></div>
+    <div class="clock" id="clock">00:00 / 08:00</div>
+  </section>
+
+  <section class="controls">
+    <button id="prev" aria-label="Previous scene">↶</button>
+    <button id="play" class="play">▶ <span>Play Story</span></button>
+    <button id="next" aria-label="Next scene">↷</button>
+    <button id="restart" class="restart">Restart</button>
+  </section>
+  <footer>Made with care · Afinur & Arshiya <span>TO BE CONTINUED…</span></footer>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
